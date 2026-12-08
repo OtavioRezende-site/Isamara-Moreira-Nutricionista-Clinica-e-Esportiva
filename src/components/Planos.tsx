@@ -21,6 +21,10 @@ export function Planos({ selectedPlanId, onSelectPlan }: PlanosProps) {
       id="planos"
       className="relative bg-gradient-to-b from-sage via-canvas/75 via-48% to-canvas text-ink pt-20 pb-28 md:pt-28 md:pb-36"
     >
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-32 fade-seam-to-sage"
+      />
       <div className="relative z-10 max-w-[1200px] mx-auto px-6 md:px-10">
         <Reveal className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-12 md:mb-14">
           <div className="max-w-[640px]">

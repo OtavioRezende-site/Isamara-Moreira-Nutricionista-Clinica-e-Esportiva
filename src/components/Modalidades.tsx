@@ -24,9 +24,9 @@ export function Modalidades({ onSelectModality }: ModalidadesProps) {
   return (
     <section
       id="modalidades"
-      className="bg-gradient-to-b from-canvas via-sage/55 via-65% to-sage text-ink py-20 md:py-28"
+      className="relative bg-gradient-to-b from-canvas via-sage/55 via-65% to-sage text-ink py-20 md:py-28"
     >
-      <div className="max-w-[1200px] mx-auto px-6 md:px-10">
+      <div className="relative z-10 max-w-[1200px] mx-auto px-6 md:px-10">
         <Reveal className="max-w-[660px] mb-12 md:mb-14">
           <p className="text-sm font-medium tracking-[0.05em] text-forest mb-3">
             {modalities.eyebrow}
@@ -110,6 +110,10 @@ export function Modalidades({ onSelectModality }: ModalidadesProps) {
           ))}
         </StaggerGroup>
       </div>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-28 fade-sage-to-seam"
+      />
     </section>
   );
 }

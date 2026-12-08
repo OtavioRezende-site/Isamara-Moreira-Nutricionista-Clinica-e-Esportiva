@@ -10,9 +10,13 @@ export function Depoimentos() {
   return (
     <section
       id="depoimentos"
-      className="bg-gradient-to-b from-canvas via-sage/35 to-canvas text-ink py-20 md:py-28"
+      className="relative bg-gradient-to-b from-canvas via-sage/35 to-canvas text-ink py-20 md:py-28"
     >
-      <div className="max-w-[1200px] mx-auto px-6 md:px-10">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 h-32 fade-seam-to-canvas"
+      />
+      <div className="relative z-10 max-w-[1200px] mx-auto px-6 md:px-10">
         <div className="max-w-[640px] mb-12">
           <p className="text-sm font-medium tracking-[0.05em] text-forest mb-3">
             {testimonials.eyebrow}
@@ -47,6 +51,10 @@ export function Depoimentos() {
           ))}
         </div>
       </div>
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-28 fade-canvas-to-seam"
+      />
     </section>
   );
 }

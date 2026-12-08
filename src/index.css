@@ -185,4 +185,14 @@
     transparent 100%
   );
 }
+.fade-sage-to-canvas {
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    color-mix(in srgb, var(--brand-canvas) 55%, var(--brand-sage) 45%) 45%,
+    color-mix(in srgb, var(--brand-canvas) 78%, var(--brand-sage) 22%) 72%,
+    var(--brand-canvas) 100%
+  );
+}
+
 
